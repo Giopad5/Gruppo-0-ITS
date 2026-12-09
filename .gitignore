@@ -1,0 +1,20 @@
+# Impostazioni personali di Claude Code
+.claude/settings.local.json
+
+# Segreti (pepe delle password, credenziali DB)
+.env
+.env.*
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dipendenze e build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
