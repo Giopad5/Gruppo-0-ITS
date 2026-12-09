@@ -17,7 +17,7 @@ Termini e stati: vedi [glossario.md](glossario.md).
   > "non c'è bisogno di un'approvazione manuale"
 - **RF-PRE-05 – Errore chiaro sullo slot già preso.** Come socio voglio ricevere un messaggio chiaro se qualcuno ha preso lo slot mentre prenotavo.
   > "una sola prenotazione riesce l'altra riceve un errore chiaro che quello slot è stato [...] prenotato"
-- **RF-PRE-06 – Le mie prenotazioni.** Come socio voglio vedere le mie prenotazioni e il loro stato (da pagare, pagata, no-show).
+- **RF-PRE-06 – Le mie prenotazioni.** Come socio voglio vedere le mie prenotazioni con stato (da pagare, pagata, no-show) e importo da pagare.
   > "fai vedere se hai prenotato"
 - **RF-PRE-07 – Prenotazione per conto di un socio.** Come admin voglio prenotare al posto di un socio che si presenta al chiosco o al bar, così da servire chi non usa internet.
   > "può essere che arrivi uno di persona e io con il mio portatile mi metto lì e dico ok il Pieri vuole il campo da bocce"
@@ -66,6 +66,8 @@ Termini e stati: vedi [glossario.md](glossario.md).
 - **DA-PRE-03 – La causale dei blocchi è un requisito?** Subito dopo aver descritto la causale "manutenzione", il docente dice "Però non è un requisito".
   > "c'ha la causale scrive manutenzione e quindi [...] se magari uno va dentro a vedere perché occuparci'è scritto manutenzione tutto qua Però non è un requisito"
   > Domanda: la causale serve solo internamente o va mostrata anche in bacheca?
-- **DA-PRE-04 – La finestra dei 14 giorni vale anche per l'admin che prenota per conto di un socio?** E il limite di 3?
+- **DA-PRE-04 – Quando l'admin prenota per conto di un socio, valgono le regole del socio?** Finestra di 14 giorni, limite di 3, tessera valida e sospensione: l'admin può superarle?
 - **DA-PRE-05 – La bacheca pubblica che periodo mostra?** Solo i prossimi 14 giorni o anche il passato?
 - **DA-PRE-06 – L'admin può spostare una prenotazione** o deve cancellarla e rifarla?
+- **DA-PRE-07 – Blocco admin sopra una prenotazione esistente.** Se l'admin vuole bloccare un campo (es. pulcini dalle 14 alle 18) e in quella fascia c'è già la prenotazione di un socio, cosa succede? Il blocco viene rifiutato, o l'admin cancella la prenotazione e il socio va avvisato?
+  > "le prenotazioni sono sacrosante perché c'è gente che paga ha preso lo slop e lì non si tocca"

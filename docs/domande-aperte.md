@@ -10,7 +10,7 @@
 |----|---------|------|-------|
 | DA-PEN-01 | La sospensione dura 30 giorni o finché il socio non salda? | C | aperta |
 | DA-PRE-01 | Una prenotazione già iniziata conta tra le 3 attive? | A | aperta |
-| DA-SOC-02 | Con una tessera nuova il socio mantiene lo stesso account e il suo storico? | B | aperta |
+| DA-SOC-02 | Con una tessera nuova il socio mantiene account, storico e **penalità attive**? | B | aperta |
 | DA-PEN-04 | Cosa succede a una prenotazione passata che l'admin non segna? | C | aperta |
 | DA-PEN-02 | La pallacanestro costa 25 € o 5 €? | C | aperta |
 | DA-SOC-01 | Quali dati del socio salviamo (indirizzo, telefono)? | B | aperta |
@@ -19,7 +19,8 @@
 
 | ID | Domanda | Area | Stato |
 |----|---------|------|-------|
-| DA-PRE-04 | Finestra di 14 giorni e limite di 3: valgono anche quando prenota l'admin per un socio? | A | aperta |
+| DA-PRE-04 | Quando l'admin prenota per un socio valgono 14 giorni, limite di 3, tessera valida e sospensione? | A | aperta |
+| DA-PRE-07 | Un blocco admin può sovrapporsi a una prenotazione già fatta da un socio? | A | aperta |
 | DA-PEN-03 | I prezzi sono modificabili dall'admin nel sistema? | C | aperta |
 | DA-PEN-05 | Una penalità ha un importo diverso dal prezzo della prenotazione? | C | aperta |
 | DA-SOC-04 | Come si recupera una password dimenticata senza invio di email? | B | aperta |

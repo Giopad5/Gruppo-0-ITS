@@ -40,14 +40,9 @@ Termini e stati: vedi [glossario.md](glossario.md).
 | RB-SOC-11 | Un socio senza tessera valida non può prenotare (vedi RB-PRE-08). |
 | RB-SOC-12 | Tessera e rinnovo si fanno e si pagano solo di persona (10 €). |
 
-## Requisiti non funzionali (RNF)
+## Requisiti non funzionali
 
-| ID | Requisito |
-|----|-----------|
-| RNF-GEN-01 | Piattaforma web, funzionante su Windows, macOS e Linux con un browser. |
-| RNF-GEN-02 | Interfaccia responsive per desktop (da 1080p a 4K) e tablet. Lo smartphone non è richiesto. |
-| RNF-GEN-03 | Nessuna integrazione con pagamenti (Stripe, PayPal) né con server di posta (SMTP). |
-| RNF-GEN-04 | Password con Argon2, sale e pepe. Il pepe non sta nel database né nel repository. |
+Spostati in [requisiti.md](requisiti.md), sezione 7 (RNF-GEN-01…).
 
 ## Casi limite
 
@@ -68,7 +63,7 @@ Termini e stati: vedi [glossario.md](glossario.md).
 - **DA-SOC-01 – Quali dati del socio salviamo?** Il committente cita nome, cognome, numero di tessera ed email, ma accenna anche a sapere "dove abiti".
   > "io so dalla tessera posso risalire il fatto che tu hai quel numero lì abiti lì"
   > Servono indirizzo e telefono? (Il telefono serve per le disdette e per contattare chi fa no-show.)
-- **DA-SOC-02 – Con una tessera nuova il socio mantiene lo stesso account?** Stesso username e password, o deve riattivarsi con un nuovo link? Lo storico delle prenotazioni e delle penalità resta?
+- **DA-SOC-02 – Con una tessera nuova il socio mantiene lo stesso account?** Stesso username e password, o deve riattivarsi con un nuovo link? Lo storico delle prenotazioni resta? **E le penalità ancora attive passano alla nuova tessera?** (Se no, far scadere la tessera diventerebbe un modo per cancellare le penalità.)
 - **DA-SOC-03 – Il link di attivazione scade dopo un certo tempo?** L'admin può rigenerarlo?
 - **DA-SOC-04 – Password dimenticata.** Senza invio di email, come si recupera? Proposta: l'admin genera un nuovo link di reimpostazione e lo invia a mano.
 - **DA-SOC-05 – Scadenza delle iscrizioni del 29 febbraio.** Scade il 28 febbraio o il 1° marzo?
